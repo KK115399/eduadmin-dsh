@@ -1,0 +1,3 @@
+- insert:
+    - id: edu-cite
+      name: '@local/dsh-edu-cite'

@@ -1,0 +1,29 @@
+{
+  "name": "@local/dsh-edu-cite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "教育管理引文助手：把题名、作者、年份与来源格式化为 GB/T 7714-2015 单条参考文献",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "scripts",
+    "icon.svg",
+    "README.md",
+    "CREATION-LOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

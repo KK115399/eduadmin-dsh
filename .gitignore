@@ -1,0 +1,11 @@
+node_modules/
+data/archive/
+data/text/
+data/output/
+data/exports/
+logs/*.json
+plugin/runtime-config.json
+plugin/cordis.patch.yml
+tests/.tmp-home/
+.DS_Store
+*.preview.html

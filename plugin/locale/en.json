@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Education administration research workbench",
+    "description": "A single right-side workbench for education administration research: overview, library, statistics, matrix, and import tabs inside one panel. Imports local PDFs in batches with archiving, extracts metadata, computes method statistics, renders a 17-column literature matrix, and generates GB/T 7714-2015 references through a Skill, a reader subagent, and an MCP library. All data stays in your local library directory.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <defs>
+    <linearGradient id="eduCiteCard" x1="48" y1="66" x2="258" y2="234" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f4f8f7"/>
+      <stop offset="1" stop-color="#e7f1ee"/>
+    </linearGradient>
+    <linearGradient id="eduCiteOut" x1="350" y1="66" x2="592" y2="234" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eaf5f1"/>
+      <stop offset="1" stop-color="#dcede7"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="48" y="66" width="210" height="168" rx="14" fill="url(#eduCiteCard)" stroke="#c2d8d1" stroke-width="1.5"/>
+  <g stroke="#2f8f7a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M86 96h-8a4 4 0 0 0-4 4v80a4 4 0 0 0 4 4h8"/>
+    <path d="M152 96h8a4 4 0 0 1 4 4v80a4 4 0 0 1-4 4h-8"/>
+  </g>
+  <g stroke="#9fb9b1" stroke-width="6" stroke-linecap="round">
+    <path d="M100 124h60" stroke="#2f8f7a"/>
+    <path d="M100 148h88"/>
+    <path d="M100 172h70"/>
+    <path d="M100 196h44" stroke="#b7cdc6"/>
+  </g>
+
+  <g stroke="#8bb5a8" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M282 150h44"/>
+    <path d="M312 136l14 14-14 14"/>
+  </g>
+
+  <rect x="350" y="66" width="242" height="168" rx="14" fill="url(#eduCiteOut)" stroke="#b6d2c9" stroke-width="1.5"/>
+  <rect x="374" y="92" width="44" height="24" rx="6" fill="#2f8f7a"/>
+  <g stroke="#7e9f96" stroke-width="6" stroke-linecap="round">
+    <path d="M374 140h178"/>
+    <path d="M374 166h194"/>
+    <path d="M374 192h132"/>
+  </g>
+  <g fill="#a9c8be">
+    <circle cx="574" cy="104" r="5"/>
+    <circle cx="574" cy="124" r="5"/>
+  </g>
+</svg>

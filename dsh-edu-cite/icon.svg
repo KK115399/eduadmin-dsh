@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="eduCiteInk" x1="9" y1="7" x2="27" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2f8f7a"/>
+      <stop offset="1" stop-color="#1f6557"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#eduCiteInk)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12.6 7.4H9.9a2.3 2.3 0 0 0-2.3 2.3v16.6a2.3 2.3 0 0 0 2.3 2.3h2.7"/>
+    <path d="M23.4 7.4h2.7a2.3 2.3 0 0 1 2.3 2.3v16.6a2.3 2.3 0 0 1-2.3 2.3h-2.7"/>
+  </g>
+  <g stroke="#3f7f6e" stroke-width="2" stroke-linecap="round">
+    <path d="M15.2 13.4h6.4"/>
+    <path d="M15.2 18h6.4"/>
+    <path d="M15.2 22.6h4.2"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Education management citation helper",
+    "description": "Formats one reference record as a GB/T 7714-2015 citation. The cite_gbt7714 tool takes a title, authors, year, source, and document type, and returns a single numbered citation: more than three authors keep the first three plus 「等」, journal articles read 「Author. Title[J]. Journal, Year(Issue): Pages.」, and a missing year, issue, or pages is omitted instead of invented. Pure local string formatting: no network, no library reads, no file writes. The index stays [1], and the tool disappears when the plugin is disabled.",
+    "detail": "docs/DETAIL.md"
+  }
+}
